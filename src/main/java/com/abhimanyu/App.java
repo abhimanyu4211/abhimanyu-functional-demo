@@ -1,6 +1,10 @@
 package com.abhimanyu;
 
-public final class App {
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class App {
     private App() {
     }
 
@@ -9,6 +13,6 @@ public final class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(greeting());
+        SpringApplication.run(App.class, args);
     }
 }
